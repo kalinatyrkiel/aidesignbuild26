@@ -621,7 +621,16 @@
   th, td { text-align: left; padding: 12px 16px; font-size: var(--text-body); line-height: var(--text-body-lh); border-bottom: 1px solid var(--line); vertical-align: top; }
   th { background: var(--dark-2); font-weight: 700; font-size: var(--text-label); color: #fff; }
   tr:last-child td { border-bottom: none; }
-  .slide-instruction-example h2 { margin-bottom: 14px; }
+  .slide-room {
+    background: #000;
+    padding: 24px 36px 56px;
+    align-items: center;
+    justify-content: center;
+  }
+  .slide-room img {
+    width: auto; height: 100%; max-width: 100%; max-height: 100%;
+    object-fit: contain;
+  }
   .slide-instruction-example .example-sign {
     align-self: flex-start; margin-bottom: 10px;
     font-size: 18px; font-weight: 700; color: var(--accent);
@@ -991,6 +1000,7 @@
     padding-top: 72px;
     padding-bottom: 72px;
   }
+  .slide.dark.slide-room { background: #000; }
   .slide.title::before {
     content: "";
     position: absolute; left: -60px; bottom: -80px;
@@ -1175,14 +1185,8 @@
   </div>
 </section>
 
-<section class="slide poll" data-section="Intro">
-  <h2>Reply with a letter in the chat</h2>
-  <div class="eyebrow poll-sub">Which best describes you?</div>
-  <div class="poll-options" style="grid-template-columns:1fr">
-    <div class="poll-option"><b>A</b>I'm a content designer or UX writer</div>
-    <div class="poll-option"><b>B</b>I'm not a content designer, but we have content designers in our organization</div>
-    <div class="poll-option"><b>C</b>I don't work with a content designer</div>
-  </div>
+<section class="slide dark slide-room" data-section="Intro">
+  <img src="whos-in-the-room.jpg" alt="Who's in the room? Product design 31%. UX and UX/UI designers 28.6%. UX writing, copywriting and content design 16.7%. Other 23.8%. Based on luma.com responses.">
 </section>
 
 <section class="slide poll" data-section="Intro">
